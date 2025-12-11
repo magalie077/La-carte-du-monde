@@ -1,0 +1,65 @@
+
+body {
+    background-color: #006341; /* Deep red base */
+    background-image:
+        radial-gradient(circle at 25px 25px, #ffdd00 3px, transparent 0),
+        radial-gradient(circle at 75px 75px, #ff5733 2px, transparent 0);
+    background-size: 100px 100px;
+      margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #fff;
+}
+header {
+    text-align: center;
+    margin-top: 50px;
+    color: #fff;
+    text-shadow: 2px 2px #000;
+}
+
+  
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-size: 1.5em;
+    font-weight: normal;
+}
+.parent {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.parent div {
+  border: 5px outset rgb(39, 3, 3);
+  background-color: rgb(211, 104, 4);
+  width: 500px;
+  height: 200px;
+  transition: transform 0.3s ease-out;
+}
+
+.parent div:hover {
+  transform: scale(1.2);}
+
+ 
+ .Roue img {
+    display: block;
+    margin: 0 auto;
+    
+    transition: transform 0.5s ease;
+    animation: spin 10s linear infinite; 
+}
+
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}

@@ -1,0 +1,123 @@
+body {
+    background-color: #b22222; /* Deep red base */
+    background-image:
+        radial-gradient(circle at 25px 25px, #ebad02 3px, transparent 0),
+        radial-gradient(circle at 75px 75px, #ebad02 2px, transparent 0);
+    background-size: 100px 100px;
+}
+ header {
+    text-align: center;
+    margin-top: 50px;
+    color: #ffb71d;
+    text-shadow: 2px 2px #000;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-size: 1.5em;
+    font-weight: normal;
+}
+
+.parent {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.parent div {
+  border: 5px outset red;
+  background-color: rgb(255, 174, 0);
+  width: 500px;
+  height: 200px;
+  transition: transform 0.3s ease-out;
+}
+
+.parent div:hover {
+  transform: scale(1.2);}
+
+ 
+.lantern{
+  position: relative;
+  /* background-color: white; */
+  margin: 0 auto;
+  width: 1000px;
+}
+ 
+.lantern{ right: 60px;}
+
+    #lantern1{  
+      position: absolute;  
+      width: 120px;
+      height: 120px;
+     
+      top:315px;
+       opacity: 0; 
+      left: 385.5px;
+      
+    background-color: rgba(238, 255, 2, 0.568);
+    border-radius: 50%;
+  box-shadow: 1px 5px 30px 10px rgb(201, 236, 1);
+  transition-duration: 1s;
+    }
+     #lantern2{  
+      position: absolute;  
+      width: 200px;
+      height: 200px;
+     
+      top:270px;
+      left: 167px;
+       opacity: 0;
+    background-color: rgba(238, 255, 2, 0.568);
+    border-radius: 50%;
+  box-shadow: 2px 5px 30px 15px rgb(201, 236, 1);
+  transition-duration: 1s;
+    }
+ #lantern3{  
+      position: absolute;  
+      width: 300px;
+      height: 350px;
+     
+      top:190px;
+      left: 470px;
+        opacity: 0; 
+    background-color: rgba(238, 255, 2, 0.568);
+    border-radius: 50%;
+  box-shadow: 2px 5px 30px 15px rgb(201, 236, 1);
+  transition-duration: 1s;
+    }
+
+    #lantern4{  
+      position: absolute;  
+      width: 200px;
+      height: 200px;
+     
+      top:270px;
+      left: 725px;
+       opacity: 0;  
+    background-color: rgba(238, 255, 2, 0.568);
+    border-radius: 50%;
+  box-shadow: 2px 5px 30px 15px rgb(201, 236, 1);
+  transition-duration: 1s;
+    }
+    #lantern1:hover{
+      opacity:1;
+    }
+      #lantern2:hover{
+      opacity:1;
+    }
+     
+      #lantern3:hover{
+      opacity:1;
+    }
+    #lantern4:hover{
+      opacity:1;
+    }

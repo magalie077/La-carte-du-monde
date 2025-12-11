@@ -1,0 +1,342 @@
+body { 
+    background-color: rgb(33, 46, 75);
+     display: flex;
+ justify-content: center;
+ align-items: center;
+     }
+     .box1 {
+        position: absolute; 
+        width: 60%;
+height: 670px;
+background-color: rgb(38, 63, 133);
+border: 8px solid #000000;
+    display: flex;          
+      justify-content: center;
+      align-items: center;
+      margin-top: 900px;
+    }
+
+     .box2 { 
+        position: absolute;
+        width: 450px;
+height: 230px;
+background-color:rgb(33, 46, 75);
+border: 5px solid #000000;
+    margin-right:500px ;
+      margin-top: 650px;
+}
+
+.box3{  
+
+     position: absolute;
+        width: 450px;
+height: 230px;
+background-color: rgb(33, 46, 75);
+border: 5px solid #000000;
+    margin-right:500px ;
+      margin-top: 1250px;
+      }
+
+      .box4 {  
+
+     position: absolute;
+        width: 450px;
+height: 230px;
+background-color: rgb(33, 46, 75);
+border: 5px solid #000000;
+    margin-left:500px ;
+      margin-top: 1250px;
+      }
+
+      .box5 {  
+
+     position: absolute;
+        width: 450px;
+height: 230px;
+background-color: rgb(33, 46, 75);
+border: 5px solid #000000;
+    margin-left:500px ;
+      margin-top: 650px;
+      }
+
+      .cercle { 
+        position: absolute;
+         width: 250px;
+  height: 250px;
+  background-color:  rgb(38, 63, 133);
+  border: 5px solid #000000;
+  border-radius: 50%;
+  margin-right: 1500px;
+  margin-top: 330px;
+}
+
+.fondaustralie{
+    position: absolute;
+width: 20%;
+height: 90px;
+background-color: rgb(38, 63, 133);
+border: 3px solid #000000;
+border-radius: 8px;
+margin-top:100px;
+}
+
+.australie1 { 
+    position: absolute;
+    font-size: 30px;
+    margin-top: 90px;
+    color: rgb(233, 210, 210);;
+    }
+    
+    .bienvenueaustralie { 
+          position: absolute;
+    font-size: 30px;
+    margin-top: 320px;
+    color: white;
+    }
+
+    .australie2 { 
+    position: absolute;
+    font-size: 30px;
+   margin-top: 1700px;
+   color: rgb(233, 210, 210);
+    }
+
+    .foodaustralie {
+        position: absolute;
+        color: white;
+        font-size: 24;
+        margin-top: 480px;
+    margin-right:488px;
+     }
+
+      .monumentaustralie {
+        position: absolute;
+        color: white;
+        font-size: 24;
+        margin-top: 480px;
+    margin-left:488px;
+     }
+
+      .populationaustralie {
+        position: absolute;
+        color: white;
+        font-size: 24;
+        margin-top:1090px;
+    margin-right:488px;
+     }
+     .traditionaustralie {
+        position: absolute;
+        color: white;
+        font-size: 24;
+        margin-top:1090px;
+    margin-left:488px;
+     }
+
+     .meatpie {
+         position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 600px;
+    margin-right:488px;
+    font-size: 9px;
+    font-family: "newspaper";
+   }
+   .fish { 
+      position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 680px;   
+    margin-right:488px;
+    font-size: 10px;
+    font-family: "newspaper";
+    }
+    .barramundi  {    position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 760px;
+    margin-right:488px;
+    font-size: 9px;
+    font-family: "newspaper";
+    }
+
+    .opera  { position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 600px;
+    margin-left:488px;
+    font-size: 8px;
+    font-family: "newspaper";
+}
+.uluru{ 
+      position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 680px;
+    margin-left:488px;
+    font-size: 9px;
+    font-family: "newspaper";
+    }
+
+    .bridge {    position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 760px;
+    margin-left:488px;
+    font-size: 10px;
+    font-family: "newspaper";
+    }
+    .sydney {
+         position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 1200px;
+    margin-right:488px;
+    font-size: 10px;
+    font-family: "newspaper";
+   }
+   .melbourne     {  position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 1270px;
+    margin-right:488px;
+    font-size: 10px;
+    font-family: "newspaper";
+   }
+   .brisbane {  position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 1340px;
+    margin-right:488px;
+    font-size: 8px;
+    font-family: "newspaper";
+   }
+
+   .day { position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 1200px;
+    margin-left:488px;
+    font-size: 10px;
+    font-family: "newspaper";
+}
+
+.anzac { 
+      position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 1270px;
+    margin-left:488px;
+    font-size: 10px;
+    font-family: "newspaper";
+    }
+
+    .bbq  {    position: absolute;
+        color: rgb(248, 232, 232);
+        font-size: 24;
+        margin-top: 1340px;
+    margin-left:488px;
+    font-size: 11px;
+    font-family: "newspaper";
+    }
+  .kangouroo { 
+        position: absolute;
+        width: 160px;
+        margin-top: 340px;
+        margin-right: 1500px;
+         }
+         .operahouse  { 
+        position: absolute;
+        width: 850px;
+        margin-top: 1500px;
+        margin-right: 1200px;
+         }
+            .australieflag  { 
+        position: absolute;
+        width: 525px;
+        margin-top: 1500px;
+        margin-left: 1450px;
+        
+         }
+  
+         .boutonretour { 
+            color: aliceblue;
+            font-size: 25px;
+            margin-left: 1600px;
+            font-family: "newspaper";
+            }
+
+            .kangouroo:hover {
+  transform: scale(1.2);
+}
+ 
+
+
+  .kangouroo {
+  width: 180px;            
+  transition: 0.5s ease;   
+}
+.kangouroo:hover {
+  filter: brightness(1.2) saturate(1.6);
+  transform: scale(1.1);   
+}
+
+ .operahouse {
+  width: 700px;            
+  transition: 0.5s ease;   
+}
+.operahouse:hover {
+  filter: brightness(1.2) saturate(1.6);
+  transform: scale(1.1);   
+}
+
+ .australieflag {
+  width: 500px;            
+  transition: 0.5s ease;   
+}
+.australieflag:hover {
+  filter: brightness(1.2) saturate(1.6);
+  transform: scale(1.1);   
+}
+
+ .foodaustralie:hover {
+    color: #000000;
+        
+     }
+
+      .monumentaustralie:hover {
+        color: #000000;
+        
+     }
+
+      .populationaustralie:hover { 
+        color: #000000;
+
+        }
+     
+     .traditionaustralie:hover  {
+        color: #000000;
+        
+        
+     }
+
+   @font-face 
+    { 
+        font-family: "newspaper";
+        src: url(../fonts/OldNewspaperTypes.ttf);
+
+}
+
+
+
+
+
+
+ 
+
+
+    
+
+      
+
+
+        

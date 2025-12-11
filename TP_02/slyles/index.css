@@ -1,0 +1,269 @@
+Body { 
+    background-color: rgb(131, 108, 75);
+    display: flex;
+    margin-left: 200px;
+    margin-top: 140px;
+    }
+
+    .cartemonde { 
+       height: 750px;
+       width: 1300px;
+       border: 8px solid rgb(73, 57, 32);
+
+     }  
+     .parchemin {
+
+  position: absolute;
+  margin-left: 30px;
+  height: 450px;
+  margin-top: 150px;
+border: 6px solid rgb(73, 57, 32);
+border-radius: 8px;
+} 
+.backgroundtitre {
+  width: 40%;
+height: 100px;
+position: absolute;
+background-color: rgb(202, 178, 147);
+border: 4px solid #362612;
+border-radius: 10px;
+top: 10px;
+left: 500px;
+}
+
+
+.titre { 
+ color: rgb(56, 43, 14);
+ position: relative;
+ font-size: 75px;
+ top: -55px;
+ left: 40px;
+ justify-content: center;
+
+font-family: "newspaper";
+}
+
+.globe { 
+  height: 190px;
+  position: absolute;
+  right: 90px;
+  bottom: -3px;
+  }
+  .pagedroite {
+    height: 420px;
+    position: absolute;
+    right: -20px;
+    top: 1px;
+}
+
+.pagebasgauche {
+  height: 400px;
+  position: absolute;
+  left: 0px;
+  bottom: -50px;
+  }
+  .pendule { 
+    position: absolute;
+    height: 500px;
+    left: -30px;
+    top: -10px;
+     }
+
+     .boutoncanada{
+      position: absolute;
+      color: rgb(241, 217, 172);
+      top: 300px;
+      left: 390px;
+      font-size: 26px;
+      }
+
+
+      .boutoncanada:hover {
+    background-color: rgb(99, 82, 59);
+    border: 1px solid;
+    border-radius: 3px;
+    }
+
+      .backgroundcanada{
+         width: 7%;
+height: 27px;
+position: absolute;
+background-color: rgb(53, 40, 23);
+border: 4px solid #9b8060;
+border-radius: 10px;
+top: 300px;
+left: 360px;
+}
+
+.backgroundbresil{
+         width: 6%;
+height: 27px;
+position: absolute;
+background-color: rgb(53, 40, 23);
+border: 4px solid #9b8060;
+border-radius: 10px;
+top: 605px;
+left: 515px;
+}
+
+.boutonbresil{
+      position: absolute;
+      color: rgb(241, 217, 172);
+      top: 607px;
+      left: 545px;
+      font-size: 26px;
+      }
+
+      .boutonbresil:hover {
+    background-color: rgb(99, 82, 59);
+    border: 1px solid;
+    border-radius: 3px;
+    }
+
+
+    .backgroundaustralie{
+         width: 6%;
+height: 27px;
+position: absolute;
+background-color: rgb(53, 40, 23);
+border: 4px solid #9b8060;
+border-radius: 10px;
+top: 690px;
+right: 515px;
+}
+
+
+.boutonaustralie{
+      position: absolute;
+      color: rgb(241, 217, 172);
+      top: 690px;
+      right: 530px;
+      font-size: 26px;
+      }
+
+        .boutonaustralie:hover {
+    background-color: rgb(99, 82, 59);
+    border: 1px solid;
+    border-radius: 3px;
+    } 
+
+    .texte { 
+      position: absolute;
+      top: 440px;
+      right: 50px;
+      font-family: "newspaper";
+      font-size: 14px;
+      } 
+
+      .texte1 { 
+      position: absolute;
+      top: 468px;
+      right: 70px;
+      font-family: "newspaper";
+      } 
+
+
+.texte2 { 
+      position: absolute;
+      top: 505px;
+      right: 24px;
+      font-family: "newspaper";
+      font-size: 14px;
+      } 
+
+      .texte3 { 
+      position: absolute;
+      top: 540px;
+      right: 130px;
+      font-family: "newspaper";
+      } 
+
+         .backgroundchine {
+         width: 6%;
+height: 27px;
+position: absolute;
+background-color: rgb(53, 40, 23);
+border: 4px solid #9b8060;
+border-radius: 10px;
+top: 405px;
+right: 650px;
+}
+
+.boutonchine{
+      position: absolute;
+      color: rgb(241, 217, 172);
+      top: 405px;
+      right: 680px;
+      font-size: 26px;
+      }
+              .boutonchine:hover {
+    background-color: rgb(99, 82, 59);
+    border: 1px solid;
+    border-radius: 3px;
+    } 
+
+    .backgroundmexique {
+         width: 6%;
+height: 27px;
+position: absolute;
+background-color: rgb(53, 40, 23);
+border: 4px solid #9b8060;
+border-radius: 10px;
+top: 450px;
+left:320px;
+}
+.boutonmexique{
+      position: absolute;
+      color: rgb(241, 217, 172);
+      top: 450px;
+      left: 335px;
+      font-size: 26px;
+      }
+
+               .boutonmexique:hover {
+    background-color: rgb(99, 82, 59);
+    border: 1px solid;
+    border-radius: 3px;
+    } 
+       .backgroundturquie {
+         width: 6%;
+height: 27px;
+position: absolute;
+background-color: rgb(53, 40, 23);
+border: 4px solid #9b8060;
+border-radius: 10px;
+top: 380px;
+left:860px;
+}
+.boutonturquie{
+      position: absolute;
+      color: rgb(241, 217, 172);
+      top: 380px;
+      left: 880px;
+      font-size: 26px;
+      }
+
+                    .boutonturquie:hover {
+    background-color: rgb(99, 82, 59);
+    border: 1px solid;
+    border-radius: 3px;
+    } 
+    
+ 
+
+
+
+ 
+
+
+@font-face { 
+  font-family:"newspaper" ;
+  src:url("../fonts/OldNewspaperTypes.ttf");
+  }
+ 
+
+ 
+
+
+
+ 
